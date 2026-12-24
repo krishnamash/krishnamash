@@ -4,12 +4,12 @@
 
 I research and build systematic trading strategies in Python, from data pipelines and backtesting to live execution.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/krishna-nilesh-mashruwala-89630b214/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krishnamash@gmail.com)
 
 ## 🏅 Recognition
 
-<a href="YOUR_RAVEN_LINK"><img src="./raven-btc-2026-12-github.png" alt="Raven BTC Research: Exceptional Research, December 2026" width="380"></a>
+<a href="https://raven-trading.com/verify#c1.WyJSVk4tSE1YQ0o0VjNFT0xIQ0w3TEhHUlZCWUtQQkkiLCJLcmlzaG5hIE1hc2hydXdhbGEiLCJCVEMgU2hvcnQtSG9yaXpvbiBBbHBoYSBDaGFsbGVuZ2UiLDIwMjYsIlJhdmVuIFRyYWRpbmciLCJBd2FyZCBmb3IgRXhjZXB0aW9uYWwgUmVzZWFyY2giLCIyMDI2LTEyLTIzIl0.CDiaT-21o-fNoutTajEkcripEw2mlo0lw2dy7Vs15SUCgZXjZI93yuPOT771SyNySiuAK228U0tJ0_bDPq11GRw"><img src="./raven-btc-2026-12-github.png" alt="Raven BTC Research: Exceptional Research, December 2026" width="380"></a>
 
 ## 📈 Featured Research
 
